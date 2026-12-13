@@ -28,6 +28,17 @@ else
         || echo "⚠️  Claude Code install failed; install it manually."
 fi
 
+echo "🧩 Installing the ai-project Claude plugin..."
+export PATH="$HOME/.local/bin:$PATH"
+if command -v claude &> /dev/null; then
+    claude plugin marketplace add lydra4/ai-project-claude-plugin \
+        || echo "  ℹ️  Marketplace already added or unreachable."
+    claude plugin install ai-project@lydra4-plugins --scope project \
+        || echo "⚠️  Plugin install failed; run: claude plugin install ai-project@lydra4-plugins --scope project"
+else
+    echo "⚠️  Claude Code not found; open a new terminal and re-run make setup."
+fi
+
 echo "🛠️ Setting up pre-commit..."
 pre-commit install
 echo "✅ Pre-commit setup completed."
