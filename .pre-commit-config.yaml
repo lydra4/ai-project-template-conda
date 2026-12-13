@@ -16,6 +16,12 @@ repos:
         language: unsupported
         types: [python]
         pass_filenames: false
+      - id: bandit
+        name: bandit
+        entry: bandit -c pyproject.toml -r src
+        language: unsupported
+        types: [python]
+        pass_filenames: false
 
   - repo: https://github.com/pre-commit/pre-commit-hooks
     rev: v6.0.0
