@@ -26,7 +26,8 @@ ENV PATH="/opt/venv/bin:${PATH}"
 
 COPY prod-requirements.txt .
 RUN pip install --no-cache-dir --upgrade pip && \
-    pip install --no-cache-dir -r prod-requirements.txt
+    pip install --no-cache-dir -r prod-requirements.txt && \
+    pip uninstall -y pip
 
 FROM base AS runtime
 
