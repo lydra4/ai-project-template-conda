@@ -38,5 +38,16 @@
             "Bash(git reset --hard:*)",
             "Bash(rm -rf:*)"
         ]
+    },
+    "extraKnownMarketplaces": {
+        "lydra4-plugins": {
+            "source": {
+                "source": "github",
+                "repo": "lydra4/ai-project-claude-plugin"
+            }
+        }
+    },
+    "enabledPlugins": {
+        "ai-project@lydra4-plugins": true
     }
 }
