@@ -99,9 +99,9 @@ jobs:
         with:
           image-ref: "local-test-image:latest"
           format: "table"
-          exit-code: "0"
+          exit-code: "1"
           ignore-unfixed: true
-          vuln-type: "library"
+          vuln-type: "os,library"
           severity: "CRITICAL,HIGH"
 
       - name: Push Docker Image
