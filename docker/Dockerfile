@@ -37,7 +37,8 @@ ARG NON_ROOT_GID="2222"
 ARG HOME_DIR="/home/${NON_ROOT_USER}"
 ARG REPO_DIR="."
 
-RUN groupadd -g ${NON_ROOT_GID} ${NON_ROOT_USER} && \
+RUN python -m pip uninstall -y pip && \
+    groupadd -g ${NON_ROOT_GID} ${NON_ROOT_USER} && \
     useradd -l -m -s /bin/bash -u ${NON_ROOT_UID} -g ${NON_ROOT_GID} ${NON_ROOT_USER}
 
 COPY --from=builder /opt/venv /opt/venv
