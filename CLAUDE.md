@@ -5,7 +5,7 @@ Config via Hydra, environment via conda (`env.yaml`).
 
 ## Commands
 
-- `make setup` / `make remove`: create / delete the conda environment
+- `make setup` / `make remove`: create / delete the conda environment; `make setup` also installs the `ai-project` Claude plugin (skills: `/ai-project:check-work`, `/ai-project:commit-message`, `/ai-project:new-module`)
 - `make test`: pytest with coverage
 - `make check`: pre-commit (ruff, ty, yaml/json checks, gitleaks, nbstripout)
 - `make build` / `make run`: Docker image / container (port 7860)
