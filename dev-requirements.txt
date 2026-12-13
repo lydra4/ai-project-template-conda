@@ -1,6 +1,6 @@
 # Code Formatting and Linting
 ruff==0.17.6
-types-PyYAML==6.0.12.20261122
+types-PyYAML==6.0.12.20261206
 
 # Pre-commit Hooks
 pre-commit==4.7.0
