@@ -1,5 +1,5 @@
 # Code Formatting and Linting
-ruff==0.17.6
+ruff==0.17.7
 types-PyYAML==6.0.12.20261206
 
 # Pre-commit Hooks
