@@ -49,5 +49,6 @@
     },
     "enabledPlugins": {
         "ai-project@lydra4-plugins": true
-    }
+    },
+      "autoUpdate": true
 }
